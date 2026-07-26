@@ -6,7 +6,7 @@ Gameplay is typed in the left terminal. The right panel shows a local map, gear,
 
 ## Play in your browser
 
-**▶ [Play Iliath](https://USERNAME.github.io/REPO/)**
+**▶ [Play Iliath](https://pat06421.github.io/IliathRpg/)**
 
 Nothing to install — the whole world is generated in your browser and saves live in `localStorage`. Use a desktop browser; the game is keyboard-driven. Click the game window once so it receives input. First load pulls in the soundtrack, so give it a moment on a slow connection.
 
